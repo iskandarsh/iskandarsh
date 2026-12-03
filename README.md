@@ -1,37 +1,127 @@
-<h1 align="center">Hi 👋, I'm Iskandar Sholeh</h1>
-<h3 align="center">A passionate fullstack developer from Indonesia</h3>
+<!-- HEADER -->
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=iskandarsh&label=Profile%20views&color=0e75b6&style=flat" alt="iskandarsh" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=6,11,20&text=Iskandar%20Sholeh&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20Web%20%26%20Android&descSize=20&descAlignY=60&animation=fadeIn" alt="Iskandar Sholeh" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=iskandarsh" alt="iskandarsh" /></a> </p>
+<a href="https://github.com/iskandarsh">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=6366F1&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B%2C+I'm+Iskandar;A+passionate+fullstack+developer+from+Indonesia;Building+for+the+Web+and+Android;Currently+learning+Kotlin+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working on [Ajari](https://play.google.com/store/apps/details?id=id.noersy.ajari) and [KokolaGroup](https://kokola.co.id/) 
+<br/>
 
-- 🌱 I’m currently learning **Kotlin**
+<a href="mailto:iskandar.sholeh22@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/iskandar-sholeh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/kconk.iskan"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.youtube.com/channel/UCoouRcHEMsxtkdO8ZDq_98Q"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://fb.com/11iskandar"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://discord.gg/374111085017694208"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-- 💬 Ask me about **Web, Android**
+<br/><br/>
 
-- 📫 How to reach me **iskandar.sholeh22@gmail.com**
+<img src="https://komarev.com/ghpvc/?username=iskandarsh&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views" />
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Mbcs7ja_olSStfL5EZ7JHd_II7SCeXc2/view?usp=sharing](https://drive.google.com/file/d/1Mbcs7ja_olSStfL5EZ7JHd_II7SCeXc2/view?usp=sharing)
+</div>
 
-- ⚡ Fun fact **I am Funny**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/iskandar-sholeh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="iskandar-sholeh" height="30" width="40" /></a>
-<a href="https://fb.com/11iskandar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="iskandar sholeh" height="30" width="40" /></a>
-<a href="https://instagram.com/kconk.iskan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kconk.iskan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/UCoouRcHEMsxtkdO8ZDq_98Q" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="iskandar sholeh" height="30" width="40" /></a>
-<a href="[https://discord.gg/374111085017694208](https://discord.gg/374111085017694208)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="MD-29 | Iskandar Sholeh#2561" height="30" width="40" /></a>
-</p>
+## 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=iskandarsh&show_icons=true&locale=en&layout=compact" alt="iskandarsh" /></p>
+**🔭 Currently working on**<br/>
+<img src="https://img.shields.io/badge/PT%20Interbat-Laravel%20Developer-6366F1?style=flat-square&logo=laravel&logoColor=white" alt="PT Interbat" />
+<img src="https://img.shields.io/badge/Internal%20HRIS-Web%20Apps-0EA5E9?style=flat-square&logo=html5&logoColor=white" alt="Internal HRIS" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=iskandarsh&show_icons=true&locale=en" alt="iskandarsh" /></p>
+<br/>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iskandarsh&" alt="iskandarsh" /></p>
+**🌱 Currently learning**<br/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+
+    </td>
+    <td width="50%" valign="top">
+
+**💬 Ask me about**<br/>
+<img src="https://img.shields.io/badge/Web-0EA5E9?style=flat-square&logo=html5&logoColor=white" alt="Web" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+
+<br/>
+
+**⚡ Fun fact**<br/>
+I am funny 😄
+
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://drive.google.com/file/d/1Mbcs7ja_olSStfL5EZ7JHd_II7SCeXc2/view?usp=sharing">
+    <img src="https://img.shields.io/badge/📄%20View%20my%20experience-6366F1?style=for-the-badge" alt="View my experience" />
+  </a>
+</div>
+
+<br/>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Web & Backend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,laravel&perline=10" alt="Web" />
+<img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" height="48" />
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=kotlin,java,dart,flutter,firebase&perline=10" alt="Mobile" />
+
+**Database**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mariadb,postgres,mongodb&perline=10" alt="Database" />
+
+**Others**<br/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,c,cs,unity,arduino&perline=10" alt="Others" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,figma,ps,postman,heroku&perline=10" alt="Tools" />
+
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iskandarsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&locale=en" />
+  <img src="https://github-readme-stats.vercel.app/api?username=iskandarsh&show_icons=true&theme=default&hide_border=true&count_private=true&locale=en" alt="GitHub stats" height="180" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=iskandarsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iskandarsh&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top languages" height="180" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=iskandarsh&theme=tokyonight&hide_border=true&background=0d1117" />
+  <img src="https://streak-stats.demolab.com?user=iskandarsh&theme=default&hide_border=true" alt="GitHub streak" />
+</picture>
+
+<br/>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=iskandarsh&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Trophies" />
+</a>
+
+</div>
+
+<br/>
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iskandarsh&bg_color=0d1117&color=6366f1&line=6366f1&point=ffffff&area=true&area_color=6366f1&hide_border=true" alt="Contribution graph" width="100%" />
+</div>
+
+<!-- FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=6,11,20&section=footer" alt="" width="100%" />
